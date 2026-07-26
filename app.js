@@ -5,7 +5,7 @@ app.get('/test-ec2', (req, res)=>{
     res.json({
         code:200,
         status:"success",
-        message:"aws ec2 connection done happily!"
+        message:"aws ec2 connection done happily! new lines are added!!"
     })
 })
 
