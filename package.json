@@ -1,0 +1,22 @@
+{
+  "name": "nodejs-aws1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/scientechshub11/nodejs-aws1.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/scientechshub11/nodejs-aws1/issues"
+  },
+  "homepage": "https://github.com/scientechshub11/nodejs-aws1#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
